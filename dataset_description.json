@@ -25,5 +25,6 @@
       "Version": "2024-09-25 (Zenodo record 13838406)"
     }
   ],
-  "HowToAcknowledge": "Please cite the original data release listed in SourceDatasets."
+  "HowToAcknowledge": "Please cite the original data release listed in SourceDatasets.",
+  "DatasetDOI": "10.82901/nemar.nm001689"
 }
