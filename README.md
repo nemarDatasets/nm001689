@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm001689-blue)](https://doi.org/10.82901/nemar.nm001689)
+
 # 5-Class Burst C-VEP with Dry EEG
 
 Raw (unprocessed) 8-channel dry-electrode scalp EEG from 24 healthy volunteers during a five-target burst code-modulated visual evoked potential (c-VEP) task, converted to BIDS (BrainVision) from the Zenodo record "5-Class Burst C-VEP with Dry EEG" (Cabrera Castillos and Dehais, record 10.5281/zenodo.13838406, published 2024-09-25, CC-BY-4.0).
