@@ -1,0 +1,18 @@
+{
+  "onset": {
+    "Description": "Marker onset in seconds from the start of the recording, converted from the upstream EEGLAB event latency.",
+    "Units": "s"
+  },
+  "duration": {
+    "Description": "Not documented upstream; 0 in the converted files."
+  },
+  "trial_type": {
+    "Description": "Marker label exactly as stored in the upstream EEGLAB event type field. Meanings are not documented upstream beyond the names. Labels BURST_1 to BURST_5 are marker names in the files; the long 0/1 strings are stored upstream as event types and are kept unchanged."
+  },
+  "value": {
+    "Description": "Integer code assigned during conversion to each distinct upstream marker label (per file)."
+  },
+  "sample": {
+    "Description": "Sample index of the marker in the converted file (500 Hz)."
+  }
+}

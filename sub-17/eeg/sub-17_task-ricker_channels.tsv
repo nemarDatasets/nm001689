@@ -1,0 +1,9 @@
+name	type	units	low_cutoff	high_cutoff	description	sampling_frequency	status	status_description
+PO7	EEG	n/a	0.0	250.0	ElectroEncephaloGram	500.0	good	n/a
+O1	EEG	n/a	0.0	250.0	ElectroEncephaloGram	500.0	good	n/a
+Oz	EEG	n/a	0.0	250.0	ElectroEncephaloGram	500.0	good	n/a
+O2	EEG	n/a	0.0	250.0	ElectroEncephaloGram	500.0	good	n/a
+PO8	EEG	n/a	0.0	250.0	ElectroEncephaloGram	500.0	good	n/a
+PO3	EEG	n/a	0.0	250.0	ElectroEncephaloGram	500.0	good	n/a
+POz	EEG	n/a	0.0	250.0	ElectroEncephaloGram	500.0	good	n/a
+PO4	EEG	n/a	0.0	250.0	ElectroEncephaloGram	500.0	good	n/a

@@ -1,0 +1,5 @@
+{
+  "participant_id": {
+    "Description": "Participant label; sub-NN is upstream file prefix P<N> (for example P1 is sub-01)."
+  }
+}

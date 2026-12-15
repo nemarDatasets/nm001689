@@ -1,0 +1,29 @@
+{
+  "Name": "5-Class Burst C-VEP with Dry EEG",
+  "BIDSVersion": "1.9.0",
+  "DatasetType": "raw",
+  "Authors": [
+    "Kalou Cabrera Castillos",
+    "Frédéric Dehais"
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "MNE-BIDS",
+      "Version": "0.20.0",
+      "CodeURL": "https://mne.tools/mne-bids/"
+    }
+  ],
+  "License": "CC-BY-4.0",
+  "Version": "1.0.0",
+  "EthicsApprovals": [
+    "The study was approved by the ethics committee of the University of Toulouse (CER approval number 2023-749) and was carried in accordance with the declaration of Helsinki."
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "https://doi.org/10.5281/zenodo.13838406",
+      "DOI": "10.5281/zenodo.13838406",
+      "Version": "2024-09-25 (Zenodo record 13838406)"
+    }
+  ],
+  "HowToAcknowledge": "Please cite the original data release listed in SourceDatasets."
+}
