@@ -1,0 +1,87 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Kalou Cabrera Castillos": {
+      "orcid": "0009-0007-3501-5885",
+      "affiliations": [
+        {
+          "name": "National Higher French Institute of Aeronautics and Space",
+          "identifier": "https://ror.org/04gyj6s21",
+          "scheme": "ROR"
+        }
+      ]
+    },
+    "Frédéric Dehais": {
+      "orcid": "0000-0002-4700-2279",
+      "affiliations": [
+        {
+          "name": "National Higher French Institute of Aeronautics and Space",
+          "identifier": "https://ror.org/04gyj6s21",
+          "scheme": "ROR"
+        }
+      ]
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.13838406",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001689",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001689",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "5-Class Burst C-VEP with Dry EEG",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "310 MB (73 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".json",
+    ".md",
+    ".tsv",
+    ".vhdr",
+    ".vmrk"
+  ],
+  "description": "Raw 8-channel dry-electrode scalp EEG from 24 healthy volunteers performing a five-target burst code-modulated visual evoked potential (c-VEP) task. Each participant completed three stimulus conditions (full, Gabor-based and Ricker-based textures), giving 72 recordings and roughly 5.6 hours of data. The data were converted to BIDS from the original Zenodo release and are intended for brain-computer interface research on c-VEP paradigms with dry EEG.",
+  "methods_description": "EEG was recorded with an 8-electrode dry Enobio system at 500 Hz (electrodes PO7, O1, Oz, O2, PO8, PO3, POz, PO4) and streamed with Lab Streaming Layer. No preprocessing, slicing or epoching was applied. A constant 80 ms lag from the streaming system is not corrected in the event times.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "c-VEP"
+    },
+    {
+      "term": "dry electrodes"
+    },
+    {
+      "term": "brain-computer interface"
+    },
+    {
+      "term": "Evoked Potentials, Visual",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D005074"
+    },
+    {
+      "term": "burst code-modulated stimulation"
+    }
+  ],
+  "source_hash": "632f6d9163581d888988189c04dcc592d17df7ac9e732e67035ce1fc95729661"
+}
